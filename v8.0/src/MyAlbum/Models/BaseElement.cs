@@ -22,6 +22,7 @@ namespace MyAlbum.Models
         protected string? _height;
         protected string? _width;
         protected bool? _rotate;
+        protected bool? _isDebug;
         protected string? _rem;
 
         #endregion
@@ -120,7 +121,11 @@ namespace MyAlbum.Models
             get => _rem ?? "";
             set => _rem = value;
         }
-        internal static bool IsDebug { get; set; }
+        internal bool IsDebug 
+        { 
+            get => _isDebug ?? false; 
+            set => _isDebug = value; 
+        }
         #endregion
 
         #region Constructors
@@ -141,6 +146,11 @@ namespace MyAlbum.Models
             _height = element.Attribute("height")?.Value;
             _width = element.Attribute("width")?.Value;
             _rotate = XmlParser.ParseBool(element.Attribute("rotate")?.Value);
+            // IsDebug is inherited. modify it only if attribute exists.
+            bool? debug = XmlParser.ParseBool(element.Attribute("debug")?.Value);
+            if (debug.HasValue)
+                _isDebug = debug.Value;
+
             _rem = element.Attribute("rem")?.Value;
         }
         internal virtual void Inherit(BaseElement parent)
@@ -149,6 +159,7 @@ namespace MyAlbum.Models
             _parentColor = parent.Color;
             _parentBgColor = parent.BgColor;
             Indent = parent.Indent + "  ";
+            IsDebug = parent.IsDebug;
         }
         internal virtual void Calculate(XGraphics gfx, Canvas parentCanvas)
         {

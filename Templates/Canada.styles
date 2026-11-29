@@ -36,24 +36,22 @@
 						DarkOrange					Lavender						MediumVioletRed					SeaGreen
     -->
     <!-- FRENCH CHARACTERS
-			l'accent aigu (acute accent) â€“ Ã©
-			l'accent grave (grave accent) â€“ Ã , Ã¨, Ã¹
-			la cÃ©dille (cedilla) â€“ Ã§
-			l'accent circonflexe (circumflex) â€“ Ã¢, Ãª, Ã®, Ã´, Ã»
-			l'accent trÃ©ma (trema) â€“ Ã«, Ã¯, Ã¼
+			l'accent aigu (acute accent) – é
+			l'accent grave (grave accent) – à, è, ù
+			la cédille (cedilla) – ç
+			l'accent circonflexe (circumflex) – â, ê, î, ô, û
+			l'accent tréma (trema) – ë, ï, ü
 			
-			L'ACCENT AIGU (ACUTE ACCENT) â€“ Ã‰
-			L'ACCENT GRAVE (GRAVE ACCENT) â€“ Ã€, Ãˆ, Ã™
-			LA CÃ‰DILLE (CEDILLA) â€“ Ã‡
-			L'ACCENT CIRCONFLEXE (CIRCUMFLEX) â€“ Ã‚, ÃŠ, ÃŽ, Ã”, Ã›
-			L'ACCENT TRÃ‰MA (TREMA) â€“ Ã‹, Ã, Ãœ
+			L'ACCENT AIGU (ACUTE ACCENT) – É
+			L'ACCENT GRAVE (GRAVE ACCENT) – À, È, Ù
+			LA CÉDILLE (CEDILLA) – Ç
+			L'ACCENT CIRCONFLEXE (CIRCUMFLEX) – Â, Ê, Î, Ô, Û
+			L'ACCENT TRÉMA (TREMA) – Ë, Ï, Ü
 			-->
     <!-- ESCAPE CHARACTERS
 			ampersand (&) is escaped to &amp; 
 			double quotes (") are escaped to &quot; 
 			single quotes (') are escaped to &apos; 
-			typographic quotes are escaped to &#8220; and &#8221; or &#x201C; and &#x201D;
-			typographyc apostrophy is excaped to &#8217; or &#x2019;
 			less than (<) is escaped to &lt; 
 			greater than (>) is escaped to &gt;
 			-->
@@ -108,8 +106,8 @@
 			-->
 		<frame style="stamp_frame" default="true" frame-type="double" frame-alignment="outside" frame-width="0.4, 0.4, 0.1" margin="2" bgcolor="255,255,255" />
     <frame style="page_border" default="false" frame-type="double" frame-alignment="outside" frame-width="0.5, 0.5, 0.2" margin="0,6" bgcolor="Ivory"/>
-    <frame style="stamp_frame_2" default="false" frame-type="double" frame-alignment="inside" frame-width="0.4, 0.5, 2.1" margin="2.2" />
-    <!--frame style="stamp_frame_3" default="false" frame-type="single" frame-alignment="inside" frame-width="3" margin="2" /-->
+    <frame style="stamp_frame_2" default="false" frame-type="single" frame-alignment="inside" frame-width="3" margin="2" />
+    <frame style="stamp_frame_3" default="false" frame-type="double" frame-alignment="inside" frame-width="0.4, 0.6, 3" margin="2.25" />
 
     <!-- TEXT
 			font-size: double
@@ -143,6 +141,12 @@
 			-->
 		<space style="default_space" default="true" width="0" height="0" bgcolor="Transparent" bgcolor_2="LavenderBlush" />
 
+    <!-- LINE
+			Used for inside perforations of coils and souvenir sheets
+			-->
+		<line style="inside" default="true" line-width="2.5" />
+
+
     <!-- STAMP
 			Width and height are the dimensions of the physical stamp. 
       Frame margin is added to width and height to define the size of the frame.
@@ -153,7 +157,7 @@
       There is no margin for a stamp.
 			-->
     <stamp style="stamp_default" default="true" vspace="1" bgcolor ="SkyBlue">
-      <frame style="stamp_frame_2" />
+      <frame style="stamp_frame_3" />
       <image style="image_default" />
       <title style="title" />
       <inside1 style="inside" />
@@ -171,7 +175,7 @@
       Row's height is determined by the height of the content plus the margin. 
       If height is given as an attribute, then the largest of the explicit value and the content is used.
 			-->
-		<row style="stamp_FS" default="true" align="center" valign="center" spacing-mode="FS" space="5" bgcolor="PaleGoldenrod"/>
+		<row style="stamp_FS" default="true" align="center" valign="center" spacing-mode="FS" space="6" bgcolor="PaleGoldenrod"/>
 		<row style="page_header" default="false" align="center" valign="top" spacing-mode="FS" space="8"  bgcolor="PaleGreen"/>
 
     <!-- COLUMN

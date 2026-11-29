@@ -53,9 +53,10 @@ namespace MyAlbum
                 }
 
                 // Option : -d, --debug
+                bool isDebug = false;
                 if (options.ContainsKey("debug"))
                 { 
-                    BaseElement.IsDebug = true;
+                    isDebug = true;
                 }
 
                 /********************************/

@@ -14,12 +14,18 @@ namespace MyAlbum.Models
         #region Properties
         public PdfDocument PdfDoc { get; set; }
         internal List<Page> Pages { get; set; } = new List<Page>();
+        public bool IsDebug { get; set; } = false;
         #endregion
-        
+
         #region Constructors
         public Album()
         {
             PdfDoc = new PdfDocument();
+        }
+        public Album(bool isDebug)
+            : this()
+        {
+            IsDebug = isDebug;
         }
         #endregion
 
@@ -37,6 +43,8 @@ namespace MyAlbum.Models
             ParseStyleElements<ImageStyle>(styles, "image", Styles.Image);
             ParseStyleElements<SpaceStyle>(styles, "space", Styles.Space);
             ParseStyleElements<StampStyle>(styles, "stamp", Styles.Stamp);
+            ParseStyleElements<LineStyle>(styles, "line", Styles.Line);
+            ParseStyleElements<RectStyle>(styles, "rect", Styles.Rect);
         }
         private void ParseStyleElements<T>(XElement styles, string elementName, Dictionary<string, T> styleDictionary)
             where T : BaseElementStyle, new()
@@ -86,7 +94,7 @@ namespace MyAlbum.Models
                 if (!pageSelection.IsEmpty && !pageSelection.Includes(pageNo))
                     continue;
 
-                Page page = new Page { PageNo = pageNo };
+                Page page = new Page { PageNo = pageNo, IsDebug = this.IsDebug };
                 page.ParseXml(pageElement);
                 Pages.Add(page);
             }

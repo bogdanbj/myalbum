@@ -68,6 +68,7 @@ namespace MyAlbum.Models
             _orientation = XmlParser.ParseOrientation(xElem.Attribute("orientation")?.Value);
             _size = XmlParser.ParsePageSize(xElem.Attribute("size")?.Value);
             _vSpace = XmlParser.ParseXUnit(xElem.Attribute("vspace")?.Value);
+            //IsDebug = XmlParser.ParseBool(xElem.Attribute("debug")?.Value) ?? false;
 
             // Add elements from style first
             if (Style?.ChildElements != null)

@@ -220,8 +220,37 @@
       </stamp>
     </row>
   </page>
-      .
-      <!--
+  .
+  <page rem="Page 4" title="Footer only">
+    <p style="date">1911-25</p>
+
+    <space height="10" />
+
+    
+    <p style="headline">Recreation Sports</p>
+    <space height="-1" />
+
+    <row space="0"  debug="true">
+      <stamp style="footer_only" width="37" height="0" f2="FISHING" />
+      <stamp style="footer_only" width="37" height="0" f2="SWIMMING" />
+    </row>
+
+    <row space="0">
+      <stamp width="76" height="52" i1="block of 4" i2="blue" i3="S 368a" >
+        <line x1="50%" y1="0" x2="50%" y2="100%" />
+        <line x1="0" y1="50%" x2="100%" y2="50%" />
+        <text-offset x="-25%" y="-25%" />
+      </stamp>
+    </row>
+
+    <row space="0">
+      <stamp style="footer_only" width="37" height="0" f2="HUNTING" />
+      <stamp style="footer_only" width="37" height="0" f2="SKIING" />
+    </row>
+
+  </page>
+  .
+  <!--
   <page rem="Page 3" style="test1">
   </page>
   .
