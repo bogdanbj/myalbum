@@ -12,9 +12,17 @@ namespace MyAlbum.Utilities
         internal static string ResolvePath(string configKey, string defaultValue)
         {
             var configPath = ConfigurationManager.AppSettings[configKey] ?? defaultValue;
+            // var configPath = GetSetting(configKey) ?? defaultValue;
             return Path.IsPathFullyQualified(configPath)
                 ? configPath
                 : Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, configPath));
         }
+
+        // internal static string? GetSetting(string key)
+        // {
+        //     var sectionName = OperatingSystem.IsMacOS() ? "appSettingsMac" : "appSettingsWin";
+        //     var section = ConfigurationManager.GetSection(sectionName) as System.Collections.Specialized.NameValueCollection;
+        //     return section?[key] ?? ConfigurationManager.AppSettings[key];
+        // }
     }
 }

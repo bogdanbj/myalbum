@@ -21,14 +21,15 @@ namespace MyAlbum
 
             try
             {
-                // Initialize fonts via FontHandler (fonts.json / FontMap backed).
-                InitializeFonts();
-                Console.WriteLine();
 
                 /****************************/
                 /*  Command line options:   */
                 /****************************/
                 var options = ArgsParser.ParseArgs(args);
+
+                // Option: -v, --version
+                if (options.ContainsKey("version"))
+                    return;
 
                 // Option: -t, --test
                 if (options.ContainsKey("test"))
@@ -58,6 +59,10 @@ namespace MyAlbum
                 { 
                     isDebug = true;
                 }
+    
+                // Initialize fonts via FontHandler (fonts.json / FontMap backed).
+                InitializeFonts();
+                Console.WriteLine();
 
                 /********************************/
                 /*  Parse the XML album file    */
