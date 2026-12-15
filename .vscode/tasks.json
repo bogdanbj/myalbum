@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build-myalbum",
+      "command": "dotnet",
+      "type": "process",
+      "args": ["build", "${workspaceFolder}/v8.0/src/MyAlbum/MyAlbum.csproj"],
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}
