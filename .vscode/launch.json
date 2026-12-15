@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "MyAlbum v8.0",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build-myalbum",
+      "program": "${workspaceFolder}/v8.0/src/MyAlbum/bin/Debug/net10.0/MyAlbum.dll",
+    //   "args": ["--version"],
+      "args": ["--input", "Canada6.album"],
+      "cwd": "${workspaceFolder}/v8.0/src/MyAlbum",
+      "console": "integratedTerminal"
+    }
+  ]
+}
