@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>FontManager</RootNamespace>
+    <AppConfig>App.$(Configuration).config</AppConfig>
+    <!-- add this line -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Show both config sources under their real names in all configurations -->
+    <None Include="App.Debug.config" />
+    <None Include="App.Release.config" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MyAlbum.Common\MyAlbum.Common.csproj" />
+  </ItemGroup>
+
+</Project>

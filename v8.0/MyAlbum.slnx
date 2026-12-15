@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/Docs/">
+    <File Path="Deploy.md" />
+    <File Path="Notes.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/FontManager/FontManager.csproj" />
+    <Project Path="src/MyAlbum.Common/MyAlbum.Common.csproj" />
+    <Project Path="src/MyAlbum/MyAlbum.csproj" />
+  </Folder>
+  <Folder Name="/Templates/">
+    <File Path="../Templates/Canada.album" />
+    <File Path="../Templates/Canada.styles" />
+    <File Path="../Templates/Canada6.album" />
+    <File Path="../Templates/Canada_modern.styles" />
+    <File Path="../Templates/myAlbum3.album" />
+    <File Path="../Templates/Test.album" />
+  </Folder>
+</Solution>

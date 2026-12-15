@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "MyAlbum": {
+      "commandName": "Project",
+      "commandLineArgs": "-i test.album\r\n-p 6\r\n\r\n",
+      "workingDirectory": "..\\..\\..\\"
+    }
+  }
+}

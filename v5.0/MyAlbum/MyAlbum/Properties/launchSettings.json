@@ -1,8 +1,0 @@
-{
-  "profiles": {
-    "MyAlbum": {
-      "commandName": "Project",
-      "commandLineArgs": "C:\\Git\\myalbum\\Templates\\test.xml"
-    }
-  }
-}
