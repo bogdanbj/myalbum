@@ -5,7 +5,7 @@
       "label": "build-myalbum",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/v8.0/src/MyAlbum/MyAlbum.csproj"],
+      "args": ["build", "${workspaceFolder}/src/MyAlbum/MyAlbum.csproj"],
       "problemMatcher": "$msCompile"
     }
   ]

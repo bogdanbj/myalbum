@@ -6,10 +6,10 @@
       "type": "coreclr",
       "request": "launch",
       "preLaunchTask": "build-myalbum",
-      "program": "${workspaceFolder}/v8.0/src/MyAlbum/bin/Debug/net10.0/MyAlbum.dll",
+      "program": "${workspaceFolder}/src/MyAlbum/bin/Debug/net10.0/MyAlbum.dll",
     //   "args": ["--version"],
       "args": ["--input", "Canada6.album"],
-      "cwd": "${workspaceFolder}/v8.0/src/MyAlbum",
+      "cwd": "${workspaceFolder}/src/MyAlbum",
       "console": "integratedTerminal"
     }
   ]
