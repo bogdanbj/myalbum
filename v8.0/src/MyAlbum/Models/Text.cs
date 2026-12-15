@@ -121,18 +121,6 @@ namespace MyAlbum.Models
             H = Canvas.H + (MarginTop + MarginBottom);
         }
 
-        /* 
-         * XGraphics gfx parameter is not used here. this is intentional 
-         * The Split method is designed to be overridden in derived classes, 
-         * where the gfx parameter will be used for word wrapping
-         */
-        //protected virtual string[] Split(XGraphics gfx)
-        //{
-        //    if (string.IsNullOrEmpty(Value))
-        //        return new string[] { "" };
-
-        //    return Value.Split(sep, StringSplitOptions.None);
-        //}
         protected TextLine[] Split(XGraphics gfx)
         {
             if (string.IsNullOrEmpty(Value))

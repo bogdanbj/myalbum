@@ -60,24 +60,34 @@ namespace MyAlbum.Models
                 }
             }
         }
-
         internal override void Calculate(XGraphics gfx, Canvas parentCanvas)
         {
             base.Calculate(gfx, parentCanvas);
 
+            XUnit y = MarginTop;
             XUnit contentHeight = XUnit.Zero;
-            // Measure children and derive column size (main axis = vertical).
-            foreach (BaseElement element in Elements)
+
+            for (int i = 0; i < Elements.Count; i++)
             {
+                BaseElement element = Elements[i];
                 element.Calculate(gfx, Canvas);
-                //this.Canvas.H += element.H;
+
+                element.Y = y;
+                y += element.H;
                 contentHeight += element.H;
+
+                if (i < Elements.Count - 1 && element is not Space)
+                {
+                    y += VSpace;
+                    contentHeight += VSpace;
+                }
+
                 this.Canvas.W = XUnit.FromPoint(Math.Max(this.Canvas.W.Point, element.W.Point));
+
             }
 
-            if (Elements.Count > 1)
-                contentHeight += XUnit.FromPoint(  (Elements.Count - 1) * VSpace.Point  );
-            this.Canvas.H = XUnit.FromPoint(Math.Max(this.Canvas.H.Point, contentHeight.Point));
+            this.Canvas.H = XUnit.FromPoint(
+                Math.Max(this.Canvas.H.Point, contentHeight.Point));
 
             // Column occupies the full canvas width; height is driven by its children.
             H = XUnit.FromPoint(Math.Max( this.H.Point, (Canvas.H + MarginTop + MarginBottom).Point));
@@ -87,10 +97,9 @@ namespace MyAlbum.Models
             BottomAlign = H;
 
             // Stack children top-to-bottom (main axis = Y).
-            XUnit y = MarginTop;
             foreach (BaseElement element in Elements)
             {
-                element.Y = y;
+                //element.Y = y;
                 y += XUnit.FromPoint(element.H.Point + VSpace.Point);
 
                 // Cross-axis (horizontal) placement by Align.
@@ -110,45 +119,6 @@ namespace MyAlbum.Models
                 }
             }
         }
-        //internal override XUnit CalculateHeight(XUnit parentHeight)
-        //{
-        //    //return string.IsNullOrEmpty(Height)
-        //    //    ? XUnit.Zero
-        //    //    : XmlParser.ParseXUnit(Height) ?? XUnit.Zero;
-
-
-        //    if (string.IsNullOrEmpty(Height))
-        //        return XUnit.Zero;
-
-        //    // Percentage height (e.g. "50%") → relative to parent height
-        //    if (Height.Contains('%'))
-        //    {
-        //        if (!double.TryParse(Height.TrimEnd('%', ' '), out double heightPercent))
-        //        {
-        //            Console.WriteLine($"Invalid height percentage: {Height}. Defaulting to 100%.");
-        //            heightPercent = 100;
-        //        }
-        //        return parentHeight * heightPercent / 100;
-        //    }
-
-        //    // Return height
-        //    return XmlParser.ParseXUnit(Height) ?? XUnit.Zero;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        //}
         internal override void Draw(XGraphics gfx)
         {
             base.Draw(gfx);

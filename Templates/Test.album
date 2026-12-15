@@ -221,7 +221,7 @@
     </row>
   </page>
   .
-  <page rem="Page 4" title="Footer only">
+  <page rem="Page 5" title="Footer only">
     <p style="date">1911-25</p>
 
     <space height="10" />
@@ -247,6 +247,41 @@
       <stamp style="footer_only" width="37" height="0" f2="HUNTING" />
       <stamp style="footer_only" width="37" height="0" f2="SKIING" />
     </row>
+
+  </page>
+  .
+  <page no="6" title="page space -1">
+    <p style="date">1959</p>
+
+    <space height="10" />
+    <row>
+      <stamp width="38" height="26" title="First Flight in Canada" image="" i1="5c" i2="blue and black" i3="S 383" f1="" f2="SILVER DART AND JET PLANE" f3="" />
+      <stamp width="26" height="38" title="Royal Visit" image="" i1="5c" i2="dark carmine" i3="S 386" f1="" f2="QUEEN ELIZABETH II" f3="" />
+      <stamp width="38" height="26" title="Plains of Abraham" image="" i1="5c" i2="crimson rose and dark green" i3="S 388" f1="" f2="NATIONAL EMBLEMS" f3="" />
+    </row>
+
+    <space height="5" />
+    <row space="8">
+      <column width="34.5">
+        <row>
+          <stamp width="30" height="26" title="NATO" image="" i1="5c" i2="violet and blue" i3="S 384" f1="" f2="GLOBE" f3="" />
+        </row>
+      </column>
+      <column width="87">
+        <p style="headline">St. Lawrence Seaway</p>
+        <space height="-1" />
+        <row space="3">
+          <stamp width="38" height="26" title="" image="" i1="5c" i2="red and blue" i3="S 387" f1="" f2="SEAWAY AND NATIONAL EMBLEMS" f3="" />
+          <stamp width="40" height="26" title="" image="" i1="4c" i2="United States" i3="S 1131" f1="" f2="JOINT ISSUE WITH UNITED STATES" f3="" />
+        </row>
+      </column>
+      <column width="34.5" >
+        <row>
+          <stamp width="30" height="26" title="Country Women" image="" i1="5c" i2="apple green and black" i3="S 385" f1="" f2="WOMAN AND TREE" f3="" />
+        </row>
+      </column>
+    </row>
+
 
   </page>
   .

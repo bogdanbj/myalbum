@@ -309,8 +309,6 @@ namespace MyAlbum.Models
                 InnerBox.X += (Frame.W - InnerBox.W) / 2;
                 InnerBox.Y += (Frame.H - InnerBox.H) / 2;
             }
-            //InnerBox.X = Frame.X + (Frame.W - InnerBox.W) / 2;
-            //InnerBox.Y = Frame.Y + (Frame.H - InnerBox.H) / 2;
             #endregion
 
             // Calculate the inner text offset relative to the center of the InnerBox.
@@ -348,21 +346,7 @@ namespace MyAlbum.Models
             {
                 I3.X = I3.Y = I3.W = I3.H = XUnit.Zero;
             }
-            //I1.Calculate(gfx, Canvas);
-            //I2.Calculate(gfx, Canvas);
-            //I3.Calculate(gfx, Canvas);
 
-            //I1.X = (Frame.W - I1.W) / 2;
-            //I2.X = (Frame.W - I2.W) / 2;
-            //I3.X = (Frame.W - I3.W) / 2;
-            //I1.X += XTextOffset;
-            //I2.X += XTextOffset;
-            //I3.X += XTextOffset;
-
-            //XUnit insiderHeight =
-            //    (string.IsNullOrEmpty(I1.Value) ? XUnit.Zero : I1.H + VSpace)
-            //    + (string.IsNullOrEmpty(I2.Value) ? XUnit.Zero : I2.H + VSpace)
-            //    + (string.IsNullOrEmpty(I3.Value) ? XUnit.Zero : I3.H + VSpace);
             XUnit insiderHeight =
                 (I1.H > XUnit.Zero ? I1.H + VSpace : XUnit.Zero)
                 + (I2.H > XUnit.Zero ? I2.H + VSpace : XUnit.Zero)
@@ -381,9 +365,6 @@ namespace MyAlbum.Models
             {
                 I3.Y = I2.H > XUnit.Zero ? I2.Y + I2.H + VSpace : I2.Y;
             }
-            //I1.Y = Frame.Y + (Frame.H - insiderHeight) / 2;
-            //I2.Y = I1.H > XUnit.Zero ? I1.Y + I1.H + VSpace : I1.Y;
-            //I3.Y = I2.H > XUnit.Zero ? I2.Y + I2.H + VSpace : I2.Y;
             I1.Y += YTextOffset;
             I2.Y += YTextOffset;
             I3.Y += YTextOffset;
@@ -460,14 +441,6 @@ namespace MyAlbum.Models
             {
                 F3.X = F3.Y = F3.W = F3.H = XUnit.Zero;
             }
-
-            //F1.Calculate(gfx, Canvas);
-            //F2.Calculate(gfx, Canvas);
-            //F3.Calculate(gfx, Canvas);
-
-            //F1.X = XUnit.Zero;
-            //F2.X = (Frame.W - F2.W) / 2; 
-            //F3.X = Frame.W - F3.W;
 
             XUnit footerHeight = XUnit.FromPoint(Math.Max(F1.H.Point, Math.Max(F2.H.Point, F3.H.Point)));
 

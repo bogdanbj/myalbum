@@ -24,7 +24,6 @@ namespace MyAlbum.Models
         protected bool? _rotate;
         protected bool? _isDebug;
         protected string? _rem;
-
         #endregion
 
         #region Core Properties
@@ -35,11 +34,6 @@ namespace MyAlbum.Models
         public XUnit H { get; set; }
         public Canvas Canvas { get; set; }
         #endregion
-
-        //#region Hooks: IsOutboundSize → YES
-        //// Overridable hooks: subclasses can disable padding/margin entirely.
-        //protected virtual bool IsOutboundSize => true;
-        //#endregion
 
         #region Properties accepting Styles
         public BaseElementStyle Style { get; set; }

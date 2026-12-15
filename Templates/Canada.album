@@ -1401,29 +1401,33 @@
 
 		<space height="-8" />
 
-		<row valign="bottom">
+		<row valign="bottom" space="7">
+			
 			<column width="42.5">
-					<stamp width="22" height="26" title="Prevent Fires" image="" i1="5c" i2="grey &amp; red" i3="S 364" f1="" f2="HOUSE ON FIRE" f3="" />
-					<space height="2" />
-					<stamp width="38" height="26" title="Hockey" image="" i1="5c" i2="ultramarine" i3="S 359" f1="" f2="ICE HOCKEY PLAYERS" f3="" />
+				<stamp width="22" height="26" title="Prevent Fires" image="" i1="5c" i2="grey &amp; red" i3="S 364" f1="" f2="HOUSE ON FIRE" f3="" />
+				<space height="2" />
+				<stamp width="38" height="26" title="Hockey" image="" i1="5c" i2="ultramarine" i3="S 359" f1="" f2="ICE HOCKEY PLAYERS" f3="" />
 			</column>
 
 			<column width="80.5">
-					<row space="0">
-						<stamp width="37" height="0" title="" image="" i1="" i2="" i3="" f1="" f2="FISHING" f3="" />
-						<stamp width="37" height="0" title="" image="" i1="" i2="" i3="" f1="" f2="SWIMMING" f3="" />
-					</row>
-					<!-- Fishing - Swimming -->
-					<stamp width="76" height="52" title="Recreation Sports" image="" i1="block of 4" i2="blue" i3="S 368a" f1="" f2="CANADA - ALL SEASONS PLAYGROUND" f3="" >
-		        <line x1="50%" y1="0" x2="50%" y2="100%" />
-            <line x1="0" y1="50%" x2="100%" y2="50%" />
-						<text-offset x="-25%" y="-25%" />
-					</stamp>
-					<!-- Hunting - Skiing-->
-					<row space="0">
-						<stamp width="37" height="0" title="" image="" i1="" i2="" i3="" f1="" f2="HUNTING" f3="" />
-						<stamp width="37" height="0" title="" image="" i1="" i2="" i3="" f1="" f2="SKIING" f3="" />
-					</row>
+				<p style="headline">Recreation Sports</p>
+				<space height="-1" />
+				
+				<row space="0">
+					<stamp style="footer_only" width="37" height="0" f2="FISHING" />
+					<stamp style="footer_only" width="37" height="0" f2="SWIMMING" />
+				</row>
+				
+				<stamp width="76" height="52" title="" image="" i1="block of 4" i2="blue" i3="S 368a" f1="" f2="" f3="" >
+					<line x1="50%" y1="0" x2="50%" y2="100%" />
+					<line x1="0" y1="50%" x2="100%" y2="50%" />
+					<text-offset x="-25%" y="-25%" />
+				</stamp>
+				
+				<row space="0">
+					<stamp style="footer_only" width="37" height="0" f2="HUNTING" />
+					<stamp style="footer_only" width="37" height="0" f2="SKIING" />
+				</row>
 			</column>
 		</row>
 	</page>
