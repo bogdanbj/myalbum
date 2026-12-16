@@ -15,10 +15,10 @@ namespace MyAlbum.Models
         protected XUnit? _marginRight;
         protected XUnit? _marginBottom;
         protected XUnit? _marginLeft;
-        protected XUnit? _paddingTop;
-        protected XUnit? _paddingRight;
-        protected XUnit? _paddingBottom;
-        protected XUnit? _paddingLeft;
+        // protected XUnit? _paddingTop;
+        // protected XUnit? _paddingRight;
+        // protected XUnit? _paddingBottom;
+        // protected XUnit? _paddingLeft;
         protected string? _height;
         protected string? _width;
         protected bool? _rotate;

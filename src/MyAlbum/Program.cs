@@ -67,7 +67,7 @@ namespace MyAlbum
                 /********************************/
                 /*  Parse the XML album file    */
                 /********************************/
-                Album album = new Album();
+                Album album = new() { IsDebug = isDebug };
 
                 XDocument xDoc = XDocument.Load(inputFile);
                 if (xDoc.Root == null)

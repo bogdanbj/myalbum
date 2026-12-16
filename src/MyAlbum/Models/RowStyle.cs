@@ -15,7 +15,6 @@ namespace MyAlbum.Models
         public VerticalAlignment? VAlign { get; set; }
         public SpacingMode? SpacingMode { get; set; }
         public XUnit? Space { get; set; }
-        public bool? Rotate { get; set; }
         #endregion
 
         internal override void ParseXml(XElement xRow)
@@ -26,7 +25,6 @@ namespace MyAlbum.Models
             VAlign = XmlParser.ParseVerticalAlignment(xRow.Attribute("valign")?.Value);
             SpacingMode = XmlParser.ParseSpacingMode(xRow.Attribute("spacing-mode")?.Value);
             Space = XmlParser.ParseXUnit(xRow.Attribute("space")?.Value);
-            Rotate = XmlParser.ParseBool(xRow.Attribute("rotate")?.Value);
         }
     }
 }
