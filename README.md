@@ -29,7 +29,7 @@ Use `osx-arm64` for Apple Silicon or change it to `osx-x64` for Intel Macs.
 ```bash
 cd ~/Git/myalbum/src/MyAlbum
 
-dotnet publish MyAlbum.csproj -c Release -r osx-arm64 --self-contained true \
+dotnet publish src/MyAlbum/MyAlbum.csproj -c Release -r osx-arm64 --self-contained true \
   -p:PublishSingleFile=true \
   -o ~/MyAlbum/MyAlbumDist
 ```
