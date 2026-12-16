@@ -360,7 +360,7 @@
     <p style="headline">50th Anniversary of the Canadian Confederation</p>
     
 		<row>
-      <stamp width="38" height="26" title="" image="" i1="3c" i2="brown" i3="S 135" f1="" f2="THE FATHERS OF CONFEDERATION" f3="" />
+      <stamp width="38" height="27" title="" image="" i1="3c" i2="brown" i3="S 135" f1="" f2="THE FATHERS OF CONFEDERATION" f3="" />
     </row>
 
     <space height="10" />
@@ -371,15 +371,15 @@
     
 		<row>
       <stamp width="22" height="26" title="" image="" i1="1c" i2="orange" i3="S 141" f1="" f2="SIR JOHN A. MACDONALD" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="2c" i2="green" i3="S 142" f1="" f2="THE FATHERS OF CONFEDERATION" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="3c" i2="brown carmine" i3="S 143" f1="" f2="PARLIAMENT BUILDING AT OTTAWA" f3="" />
+      <stamp width="39.5" height="27.5" title="" image="" i1="2c" i2="green" i3="S 142" f1="" f2="THE FATHERS OF CONFEDERATION" f3="" />
+      <stamp width="38" height="27.5" title="" image="" i1="3c" i2="brown carmine" i3="S 143" f1="" f2="PARLIAMENT BUILDING AT OTTAWA" f3="" />
       <stamp width="22" height="26" title="" image="" i1="5c" i2="violet" i3="S 144" f1="" f2="SIR WILFRID LAURIER" f3="" />
     </row>
     
     <space height="2" />
     <row>
-      <stamp width="38" height="26" title="" image="" i1="12c" i2="dark blue" i3="S 145" f1="" f2="MAP OF CANADA" f3="" />
-      <stamp width="26" height="38" title="" image="" i1="20c" i2="orange" i3="S E3" f1="" f2="FIVE STAGES OF MAIL TRANSPORTATION,\nSPECIAL DELIVERY" f3="" />
+      <stamp width="38" height="27" title="" image="" i1="12c" i2="dark blue" i3="S 145" f1="" f2="MAP OF CANADA" f3="" />
+      <stamp width="27" height="38" title="" image="" i1="20c" i2="orange" i3="S E3" f1="" f2="FIVE STAGES OF MAIL TRANSPORTATION,\nSPECIAL DELIVERY" f3="" />
     </row>
 
     <space height="10" />
@@ -389,9 +389,9 @@
     <p style="headline">Historical Issue</p>
 
 		<row>
-      <stamp width="38" height="26" title="" image="" i1="12c" i2="green" i3="S 147" f1="" f2="LAURIER AND MACDONALD" f3="" />
+      <stamp width="38" height="27" title="" image="" i1="12c" i2="green" i3="S 147" f1="" f2="LAURIER AND MACDONALD" f3="" />
       <stamp width="22" height="26" title="" image="" i1="5c" i2="violet" i3="S 146" f1="" f2="THOMAS D&#8217;ARCY MCGEE" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="20c" i2="brown carmine" i3="S 148" f1="" f2="BALDWIN AND LAFONTAINE" f3="" />
+      <stamp width="38.5" height="27" title="" image="" i1="20c" i2="brown carmine" i3="S 148" f1="" f2="BALDWIN AND LAFONTAINE" f3="" />
     </row>
   </page>
 
@@ -416,22 +416,22 @@
     <space height="10" />
     <!--p style="headline">Pictorials</p-->
     <row>
-      <stamp width="38" height="26" title="" image="" i1="5c" i2="brown olive" i3="S C1" f1="" f2="ALLEGORY OF FLIGHT, AIR MAIL" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="10c" i2="green" i3="S 155" f1="" f2="MOUNT HURD" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="12c" i2="gray" i3="S 156" f1="" f2="QUEBEC BRIDGE" f3="" />
+      <stamp width="38.5" height="27" title="" image="" i1="5c" i2="brown olive" i3="S C1" f1="" f2="ALLEGORY OF FLIGHT, AIR MAIL" f3="" />
+      <stamp width="38.5" height="27" title="" image="" i1="10c" i2="green" i3="S 155" f1="" f2="MOUNT HURD" f3="" />
+      <stamp width="38.5" height="27" title="" image="" i1="12c" i2="gray" i3="S 156" f1="" f2="QUEBEC BRIDGE" f3="" />
     </row>
 
     <space height="2" />
     <row>
-      <stamp width="38" height="26" title="" image="" i1="20c" i2="dark carmine" i3="S 157" f1="" f2="HARVESTING WHEAT" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="50c" i2="dark blue" i3="S 158" f1="" f2="SCHOONER BLUENOSE" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="$1" i2="olive green" i3="S 159" f1="" f2="PARLIAMENT BUILDING" f3="" />
+      <stamp width="39" height="27" title="" image="" i1="20c" i2="dark carmine" i3="S 157" f1="" f2="HARVESTING WHEAT" f3="" />
+      <stamp width="39" height="27" title="" image="" i1="50c" i2="dark blue" i3="S 158" f1="" f2="SCHOONER BLUENOSE" f3="" />
+      <stamp width="38" height="27" title="" image="" i1="$1" i2="olive green" i3="S 159" f1="" f2="PARLIAMENT BUILDING" f3="" />
     </row>
 
     <space height="10" />
     <p style="headline">Coil Stamps: Perforated 8 Vertically</p>
     <row>
-      <stamp width="44" height="26" title="" image="" i1="1c" i2="orange" i3="S 160pa" f1="" f2="" f3="" >
+      <stamp width="43.25" height="26" title="" image="" i1="1c" i2="orange" i3="S 160pa" f1="" f2="" f3="" >
         <line x1="50%" y1="0" x2="50%" y2="100%" />
         <text-offset x="-25%" y="0" />
       </stamp>
@@ -476,19 +476,19 @@
     <!--p style="headline">Pictorials</p-->
 
     <row space="5">
-      <stamp width="38" height="26" title="" image="" i1="5c" i2="brown olive" i3="S C2" f1="" f2="MERCURY CIRCLING GLOBE, AIR MAIL" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="12c" i2="gray black" i3="S 174" f1="" f2="THE CITADEL AT QUEBEC" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="20c" i2="brown red" i3="S 175" f1="" f2="HARVESTING WHEAT" f3="" />
+      <stamp width="39" height="27.5" title="" image="" i1="5c" i2="brown olive" i3="S C2" f1="" f2="MERCURY CIRCLING GLOBE, AIR MAIL" f3="" />
+      <stamp width="39" height="27.5" title="" image="" i1="12c" i2="gray black" i3="S 174" f1="" f2="THE CITADEL AT QUEBEC" f3="" />
+      <stamp width="39" height="27.5" title="" image="" i1="20c" i2="brown red" i3="S 175" f1="" f2="HARVESTING WHEAT" f3="" />
     </row>
 
     <space height="2" />
     <row>
-      <stamp width="38" height="26" title="" image="" i1="50c" i2="dull blue" i3="S 176" f1="" f2="MUSEUM AT GRAND PRE" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="$1" i2="dark olive green" i3="S 177" f1="" f2="MT. EDITH CAVELL" f3="" />
+      <stamp width="39" height="27.5" title="" image="" i1="50c" i2="dull blue" i3="S 176" f1="" f2="MUSEUM AT GRAND PRE" f3="" />
+      <stamp width="39.5" height="27.5" title="" image="" i1="$1" i2="dark olive green" i3="S 177" f1="" f2="MT. EDITH CAVELL" f3="" />
     </row>
   </page>
 
-  <page no="12" title="Imperial Economic Conference, Ottawa (1932)">
+  <page no="12" title="Coils and Imperial Economic Conference, Ottawa (1932)">
     <p style="date">1930-31</p>
     
 		<space height="5" />
@@ -536,7 +536,7 @@
       <column width="42">
         <p style="date">1932</p>
 				<space height="2" />
-				<stamp width="38" height="26" title="" image="" i1="6c/5c" i2="brown olive" i3="S C3" f1="" f2="ALLEGORY OF FLIGHT,\nAIR MAIL, SURCHARGED" f3="" />
+				<stamp width="38" height="27" title="" image="" i1="6c/5c" i2="brown olive" i3="S C3" f1="" f2="ALLEGORY OF FLIGHT,\nAIR MAIL, SURCHARGED" f3="" />
       </column>
     </row>
 
@@ -546,11 +546,11 @@
 		<space height="3" />
 		<p style="headline">Imperial Economic Conference, Ottawa</p>
 
-    <row>
+    <row valign="bottom">
       <stamp width="22" height="26" title="" image="" i1="3c" i2="deep red" i3="S 192" f1="" f2="KING GEORGE V" f3="" />
       <stamp width="22" height="26" title="" image="" i1="5c" i2="dull blue" i3="S 193" f1="" f2="EDWARD, PRINCE OF WALES" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="13c" i2="deep green" i3="S 194" f1="" f2="ALLEGORY OF BRITISH EMPIRE" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="6c/5c" i2="brown olive" i3="S C4" f1="" f2="MERCURY CIRCLING GLOBE,\nAIR MAIL, SURCHARGED" f3="" />
+      <stamp width="39" height="27.5" title="" image="" i1="13c" i2="deep green" i3="S 194" f1="" f2="ALLEGORY OF BRITISH EMPIRE" f3="" />
+      <stamp width="38" height="27.5" title="" image="" i1="6c/5c" i2="brown olive" i3="S C4" f1="" f2="MERCURY CIRCLING GLOBE,\nAIR MAIL, SURCHARGED" f3="" />
     </row>
 	</page>
 
@@ -562,16 +562,16 @@
 
     <row>
       <stamp width="22" height="26" title="" image="" i1="1c" i2="dark green" i3="S 195" f1="" f2="KING GEORGE V" f3="" />
-      <stamp width="22" height="26" title="" image="" i1="2c" i2="black brown" i3="S 196" f1="" f2="" f3="" />
+      <stamp width="23" height="26" title="" image="" i1="2c" i2="black brown" i3="S 196" f1="" f2="" f3="" />
       <stamp width="22" height="26" title="" image="" i1="3c" i2="deep red" i3="S 197" f1="" f2="" f3="" />
       <stamp width="22" height="26" title="" image="" i1="4c" i2="ochre" i3="S 198" f1="" f2="" f3="" />
     </row>
 
     <space height="2" />
-    <row>
+    <row valign="bottom">
       <stamp width="22" height="26" title="" image="" i1="5c" i2="dark blue" i3="S 199" f1="" f2="" f3="" />
       <stamp width="22" height="26" title="" image="" i1="6c" i2="red orange" i3="S 200" f1="" f2="" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="13c" i2="dull violet" i3="S 201" f1="" f2="THE CITADEL AT QUEBEC" f3="" />
+      <stamp width="39" height="27.25" title="" image="" i1="13c" i2="dull violet" i3="S 201" f1="" f2="THE CITADEL AT QUEBEC" f3="" />
     </row>
     
 		<space height="17" />
@@ -599,7 +599,7 @@
 		<space height="5" />
     <row>
       <stamp width="46" height="29" title="UPU Meeting" image="" i1="5c" i2="dark blue" i3="S 202" f1="" f2="PARLIAMENT BUILDINGS, OTTAWA" f3="" />
-      <stamp width="38" height="26" title="Grain Exhibition" image="" i1="20c" i2="brown red" i3="S 203" f1="" f2="HARVESTING WHEAT,\nOVERPRINTED" f3="" />
+      <stamp width="39" height="27.5" title="Grain Exhibition" image="" i1="20c" i2="brown red" i3="S 203" f1="" f2="HARVESTING WHEAT,\nOVERPRINTED" f3="" />
       <stamp width="44" height="28" title="Royal William" image="" i1="5c" i2="dark blue" i3="S 204" f1="" f2="STEAMSHIP ROYAL WILLIAM" f3="" />
     </row>
 
@@ -607,7 +607,7 @@
     <row space="0">
       <stamp width="31" height="42" title="Jacques Cartier" image="" i1="3c" i2="blue" i3="S 208" f1="" f2="CARTIER&#8217;S ARRIVAL AT QUEBEC" f3="" />
       <space width="13.5" />
-			<stamp width="38" height="26" title="Loyalists" image="" i1="10c" i2="olive green" i3="S 209" f1="" f2="LOYALISTS STATUE" f3="" />
+			<stamp width="39" height="28" title="Loyalists" image="" i1="10c" i2="olive green" i3="S 209" f1="" f2="LOYALISTS STATUE" f3="" />
       <space width="12.5" />
 			<stamp width="31" height="35" title="New Brunswick" image="" i1="2c" i2="brown" i3="S 210" f1="" f2="SEAL OF NEW BRUNSWICK" f3="" />
     </row>
@@ -618,17 +618,17 @@
 		<space height="5" />
 		<p style="headline">King George V, Silver Jubilee</p>
 
-    <row>
+    <row valign="bottom">
       <stamp width="22" height="26" title="" image="" i1="1c" i2="green" i3="S 211" f1="" f2="PRINCESS ELIZABETH" f3="" />
 			<stamp width="22" height="26" title="" image="" i1="2c" i2="brown" i3="S 212" f1="" f2="DUKE OF YORK" f3="" />
-			<stamp width="38" height="26" title="" image="" i1="3c" i2="carmine" i3="S 213" f1="" f2="KING GEORGE V AND QUEEN MARY" f3="" />
+			<stamp width="38" height="26.5" title="" image="" i1="3c" i2="carmine" i3="S 213" f1="" f2="KING GEORGE V AND QUEEN MARY" f3="" />
 			<stamp width="22" height="26" title="" image="" i1="5c" i2="blue" i3="S 214" f1="" f2="PRINCE OF WALES" f3="" />
     </row>
 
 		<space height="2" />
     <row>
-      <stamp width="38" height="26" title="" image="" i1="10c" i2="green" i3="S 215" f1="" f2="WINDSOR CASTLE" f3="" />
-			<stamp width="38" height="26" title="" image="" i1="13c" i2="dark blue" i3="S 216" f1="" f2="ROYAL YACHT BRITANIA" f3="" />
+      <stamp width="38" height="27" title="" image="" i1="10c" i2="green" i3="S 215" f1="" f2="WINDSOR CASTLE" f3="" />
+			<stamp width="38" height="27" title="" image="" i1="13c" i2="dark blue" i3="S 216" f1="" f2="ROYAL YACHT BRITANNIA" f3="" />
     </row>
 	</page>
 
@@ -652,15 +652,15 @@
 		
 		<space height="10" />
     <row>
-      <stamp width="38" height="26" title="" image="" i1="6c" i2="red brown" i3="S C5" f1="" f2="DAEDALUS IN FLIGHT, AIR MAIL" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="10c" i2="carmine rose" i3="S 223" f1="" f2="R.C.M.P." f3="" />
-      <stamp width="38" height="26" title="" image="" i1="13c" i2="violet" i3="S 224" f1="" f2="CONFEDERATION CONFERENCE,\nCHARLOTTETOWN, 1864" f3="" />
+      <stamp width="38" height="27" title="" image="" i1="6c" i2="red brown" i3="S C5" f1="" f2="DAEDALUS IN FLIGHT, AIR MAIL" f3="" />
+      <stamp width="38" height="27" title="" image="" i1="10c" i2="carmine rose" i3="S 223" f1="" f2="R.C.M.P." f3="" />
+      <stamp width="38" height="27" title="" image="" i1="13c" i2="violet" i3="S 224" f1="" f2="CONFEDERATION CONFERENCE,\nCHARLOTTETOWN, 1864" f3="" />
     </row>
 
 		<row>
-      <stamp width="38" height="26" title="" image="" i1="6c" i2="olive green" i3="S 225" f1="" f2="NIAGARA FALLS" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="10c" i2="dull violet" i3="S 226" f1="" f2="PARLIAMENT BUILDINGS,\nVICTORIA, B.C." f3="" />
-      <stamp width="38" height="26" title="" image="" i1="13c" i2="deep blue" i3="S 227" f1="" f2="CHAMPLAIN MONUMENT, QUEBEC" f3="" />
+      <stamp width="38" height="27" title="" image="" i1="6c" i2="olive green" i3="S 225" f1="" f2="NIAGARA FALLS" f3="" />
+      <stamp width="38" height="27" title="" image="" i1="10c" i2="dull violet" i3="S 226" f1="" f2="PARLIAMENT BUILDINGS,\nVICTORIA, B.C." f3="" />
+      <stamp width="38" height="27" title="" image="" i1="13c" i2="deep blue" i3="S 227" f1="" f2="CHAMPLAIN MONUMENT, QUEBEC" f3="" />
     </row>
 		
 		<space height="10" />
@@ -703,7 +703,7 @@
 		<space height="15" />
 		<p style="headline">Coronation Issue</p>
     <row>
-      <stamp width="38" height="26" title="" image="" i1="10c" i2="carmine" i3="S 237" f1="" f2="KING GEORGE VI AND QUEEN ELIZABETH" f3="" />
+      <stamp width="38" height="27" title="" image="" i1="10c" i2="carmine" i3="S 237" f1="" f2="KING GEORGE VI AND QUEEN ELIZABETH" f3="" />
     </row>
 		
 		<space height="15" />
@@ -732,16 +732,16 @@
 		<p style="headline">Pictorial Issue</p>
 
     <row valign="bottom">
-      <stamp width="38" height="26" title="" image="" i1="6c" i2="deep blue" i3="S C6" f1="" f2="MONOPLANE OVER MACKENZIE RIVER,\nAIR MAIL" f3="" />
-      <stamp width="26" height="38" title="" image="" i1="10c" i2="dark carmine" i3="S 241" f1="" f2="MEMORIAL CHAMBER,\nPARLIAMENT BUILDING, OTTAWA" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="13c" i2="deep blue" i3="S 242" f1="" f2="ENTRANCE TO HALIFAX HARBOR" f3="" />
+      <stamp width="38" height="27" title="" image="" i1="6c" i2="deep blue" i3="S C6" f1="" f2="MONOPLANE OVER MACKENZIE RIVER,\nAIR MAIL" f3="" />
+      <stamp width="27" height="38" title="" image="" i1="10c" i2="dark carmine" i3="S 241" f1="" f2="MEMORIAL CHAMBER,\nPARLIAMENT BUILDING, OTTAWA" f3="" />
+      <stamp width="38" height="27" title="" image="" i1="13c" i2="deep blue" i3="S 242" f1="" f2="ENTRANCE TO HALIFAX HARBOR" f3="" />
     </row>
 
 		<space height="5" />
     <row>
       <stamp width="38" height="26" title="" image="" i1="20c" i2="red brown" i3="S 243" f1="" f2="FORT GARRY GATE, WINNIPEG" f3="" />
       <stamp width="38" height="26" title="" image="" i1="50c" i2="green" i3="S 244" f1="" f2="ENTRANCE TO VANCOUVER HARBOR" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="$1" i2="dull violet" i3="S 245" f1="" f2="CHATEAU DE RAMESAY, MONTREAL" f3="" />
+      <stamp width="38" height="26" title="" image="" i1="$1" i2="dull violet" i3="S 245" f1="" f2="CHÂTEAU DE RAMEZAY, MONTREAL" f3="" />
     </row>
 
 
@@ -752,9 +752,9 @@
 		<p style="headline">Visit of King George VI and Queen Elizabeth to Canada and the US</p>
 
     <row valign="bottom">
-      <stamp width="38" height="26" title="" image="" i1="1c" i2="green &amp; black" i3="S 246" f1="" f2="PRINCESSES ELIZABETH AND MARGARET" f3="" />
-      <stamp width="26" height="38" title="" image="" i1="2c" i2="brown &amp; black" i3="S 247" f1="" f2="WAR MEMORIAL, OTTAWA" f3="" />
-      <stamp width="38" height="26" title="" image="" i1="3c" i2="dark carmine &amp; black" i3="S 248" f1="" f2="KING GEORGE VI AND QUEEN ELIZABETH" f3="" />
+      <stamp width="38" height="27" title="" image="" i1="1c" i2="green &amp; black" i3="S 246" f1="" f2="PRINCESSES ELIZABETH AND MARGARET" f3="" />
+      <stamp width="27" height="38.5" title="" image="" i1="2c" i2="brown &amp; black" i3="S 247" f1="" f2="WAR MEMORIAL, OTTAWA" f3="" />
+      <stamp width="38" height="26.5" title="" image="" i1="3c" i2="dark carmine &amp; black" i3="S 248" f1="" f2="KING GEORGE VI AND QUEEN ELIZABETH" f3="" />
     </row>
 	</page>
 
@@ -895,7 +895,7 @@
       <stamp width="22" height="26" title="" image="" i1="1c" i2="green" i3="S O1" f1="" f2="" f3="" />
       <stamp width="22" height="26" title="" image="" i1="2c" i2="brown" i3="S O2" f1="" f2="" f3="" />
       <stamp width="22" height="26" title="" image="" i1="3c" i2="rose violet" i3="S O3" f1="" f2="" f3="" />
-      <stamp width="22" height="26" title="" image="" i1="4c" i2="dark carmine" i3="S )4" f1="" f2="" f3="" />
+      <stamp width="22" height="26" title="" image="" i1="4c" i2="dark carmine" i3="S O4" f1="" f2="" f3="" />
     </row>
 
 		<space height="15" />
@@ -937,7 +937,7 @@
 
 		<row>
       <stamp width="47" height="31" title="" image="" i1="10c" i2="green" i3="S E11" f1="" f2="COAT OF ARMS AND FLAGS" f3="" />
-      <stamp width="47" height="31" title="" image="" i1="16c" i2="bright ultramarine" i3="S CE3" f1="" f2="TRANSATLANTIC MAIL PLANE OVER QUEBEQ,\nAIR MAIL, &quot;E&quot; CIRCUMFLEX" f3="" />
+      <stamp width="47" height="31" title="" image="" i1="16c" i2="bright ultramarine" i3="S CE3" f1="" f2="TRANSATLANTIC MAIL PLANE OVER QUEBEC,\nAIR MAIL, &quot;E&quot; CIRCUMFLEX" f3="" />
       <stamp width="47" height="31" title="" image="" i1="17c" i2="bright ultramarine" i3="S CE4" f1="" f2="&quot;E&quot; GRAVE" f3="" />
     </row>
 	</page>  
@@ -991,7 +991,7 @@
 			<space width="3" />
       <stamp width="32" height="38" title="Alexander Graham Bell" image="" i1="4c" i2="deep blue" i3="S 274" f1="" f2="BELL AND WINGED FIGURE OF FAME" f3="" />
 			<space width="16" />
-      <stamp width="22" height="25" title="Royal Wedding" image="" i1="4c" i2="deep blue" i3="276" f1="" f2="PRINCESS ELIZABETH" f3="" />
+      <stamp width="22" height="25" title="Royal Wedding" image="" i1="4c" i2="deep blue" i3="S 276" f1="" f2="PRINCESS ELIZABETH" f3="" />
 			<space width="19" />
       <stamp width="26" height="38" title="Confederation" image="" i1="4c" i2="deep blue" i3="S 275" f1="" f2="CANADIAN CITIZENSHIP" f3="" />
 			<space width="6" />
@@ -1000,7 +1000,7 @@
 		<space height="5" />
 		<row>
       <stamp width="38" height="26" title="Responsible Government" image="" i1="4c" i2="grey" i3="S 277" f1="" f2="PARLIAMENT BUILDING, OTTAWA" f3="" />
-      <stamp width="38" height="26" title="Newfoundland" image="" i1="4c" i2="deep green" i3="282" f1="" f2="JOHN CABOT&#8217;S SHIP &quot;MATTHEW&quot;" f3="" />
+      <stamp width="38" height="26" title="Newfoundland" image="" i1="4c" i2="deep green" i3="S 282" f1="" f2="JOHN CABOT&#8217;S SHIP &quot;MATTHEW&quot;" f3="" />
       <stamp width="38" height="26" title="Halifax Bicentenary" image="" i1="4c" i2="purple" i3="S 283" f1="" f2="THE FOUNDING OF HALIFAX, 1749" f3="" />
 		</row>
 
@@ -1039,7 +1039,7 @@
 		<row>
       <stamp width="22" height="26" title="" image="" i1="5c" i2="deep blue" i3="S 288" f1="" f2="" f3="" />
       <stamp width="22" height="26" title="" image="" i1="2c" i2="olive green" i3="S 305" f1="" f2="" f3="" />
-      <stamp width="22" height="26" title="" image="" i1="4c" i2="orange vermillion" i3="S 306" f1="" f2="" f3="" />
+      <stamp width="22" height="26" title="" image="" i1="4c" i2="orange vermilion" i3="S 306" f1="" f2="" f3="" />
     </row>
 
 		<space height="15" />
@@ -1065,7 +1065,7 @@
 		<row>
       <stamp width="22" height="26" title="" image="" i1="5c" i2="deep blue,\nG" i3="S O20" f1="" f2="" f3="" />
       <stamp width="22" height="26" title="" image="" i1="2c" i2="olive green,\nG" i3="S O28" f1="" f2="" f3="" />
-      <stamp width="22" height="26" title="" image="" i1="4c" i2="orange vermillion,\nG" i3="S O29" f1="" f2="" f3="" />
+      <stamp width="22" height="26" title="" image="" i1="4c" i2="orange vermilion,\nG" i3="S O29" f1="" f2="" f3="" />
     </row>
 	</page>
 
@@ -1100,7 +1100,7 @@
         <line x1="50%" y1="0" x2="50%" y2="100%" />
         <text-offset x="-25%" y="0" />
       </stamp>
-      <stamp width="44" height="25" title="" image="" i1="4c" i2="orange vermillion" i3="S 310pa" f1="" f2="" f3="" >
+      <stamp width="44" height="25" title="" image="" i1="4c" i2="orange vermilion" i3="S 310pa" f1="" f2="" f3="" >
         <line x1="50%" y1="0" x2="50%" y2="100%" />
         <text-offset x="-25%" y="0" />
       </stamp>
@@ -1142,14 +1142,14 @@
       <stamp width="22" height="26" title="" image="" i1="3c" i2="turquoise green" i3="S 303" f1="" f2="SIR ROBERT LAIRD BORDEN" f3="" />
       <stamp width="22" height="26" title="" image="" i1="4c" i2="rose pink" i3="S 304" f1="" f2="WILLIAM L. MACKENZIE KING" f3="" />
       <stamp width="22" height="26" title="" image="" i1="3c" i2="rose lilac" i3="S 318" f1="" f2="SIR JOHN J. C. ABBOT" f3="" />
-      <stamp width="22" height="26" title="" image="" i1="4c" i2="orange vermillion" i3="S 319" f1="" f2="ALEXANDER MACKENZIE" f3="" />
+      <stamp width="22" height="26" title="" image="" i1="4c" i2="orange vermilion" i3="S 319" f1="" f2="ALEXANDER MACKENZIE" f3="" />
       <stamp width="22" height="26" title="" image="" i1="4c" i2="violet" i3="S 349" f1="" f2="SIR JOHN S. D. THOMPSON" f3="" />
     </row>
 
 		<space height="2" />
 		<row>
-      <stamp width="22" height="26" title="" image="" i1="5c" i2="bright blue" i3="S 350" f1="" f2="SIR MACKENZIE BOWEL" f3="" />
-      <stamp width="22" height="26" title="" image="" i1="4c" i2="violet" i3="S 357" f1="" f2="" f3="RICHARD BENNET" />
+      <stamp width="22" height="26" title="" image="" i1="5c" i2="bright blue" i3="S 350" f1="" f2="SIR MACKENZIE BOWELL" f3="" />
+      <stamp width="22" height="26" title="" image="" i1="4c" i2="violet" i3="S 357" f1="" f2="" f3="RICHARD BENNETT" />
       <stamp width="22" height="26" title="" image="" i1="5c" i2="ultramarine" i3="S 358" f1="" f2="" f3="SIR CHARLES TUPPER" />
     </row>
 
@@ -1228,7 +1228,7 @@
 		    <p style="headline">Red Cross Conference</p>
 
 				<row>
-					<stamp width="38" height="26" title="" image="" i1="4c" i2="blue $amp; red" i3="S 317" f1="" f2="" f3="" />
+					<stamp width="38" height="26" title="" image="" i1="4c" i2="blue &amp; red" i3="S 317" f1="" f2="" f3="" />
 				</row>
 			</column>
 		</row>	
@@ -1244,7 +1244,7 @@
       <stamp width="22" height="26" title="" image="" i1="3c" i2="brown" i3="S 323" f1="" f2="MOOSE" f3="" />
       <stamp width="22" height="26" title="" image="" i1="4c" i2="slate" i3="S 324" f1="" f2="BIGHORN SHEEP" f3="" />
       <stamp width="22" height="26" title="" image="" i1="4c" i2="grey" i3="S 335" f1="" f2="WALRUS" f3="" />
-      <stamp width="22" height="26" title="" image="" i1="5c" i2="ultramarine" i3="S 336" f1="" f2="BEVER" f3="" />
+      <stamp width="22" height="26" title="" image="" i1="5c" i2="ultramarine" i3="S 336" f1="" f2="BEAVER" f3="" />
     </row>
 
 		<space height="2" />
@@ -1268,7 +1268,7 @@
       <stamp width="22" height="26" title="" image="" i1="2c" i2="green" i3="S 326" f1="" f2="" f3="" />
       <stamp width="22" height="26" title="" image="" i1="3c" i2="carmine rose" i3="S 327" f1="" f2="" f3="" />
       <stamp width="22" height="26" title="" image="" i1="4c" i2="violet" i3="S 328" f1="" f2="" f3="" />
-      <stamp width="22" height="26" title="" image="" i1="5c" i2="Ultramarine" i3="S 329" f1="" f2="" f3="" />
+      <stamp width="22" height="26" title="" image="" i1="5c" i2="ultramarine" i3="S 329" f1="" f2="" f3="" />
     </row>
 
 		<space height="7" />
@@ -1279,7 +1279,7 @@
       <stamp width="22" height="26" title="" image="" i1="2c" i2="green,\nG" i3="S O34" f1="" f2="" f3="" />
       <stamp width="22" height="26" title="" image="" i1="3c" i2="carmine rose,\nG" i3="S O35" f1="" f2="" f3="" />
       <stamp width="22" height="26" title="" image="" i1="4c" i2="violet,\nG" i3="S O36" f1="" f2="" f3="" />
-      <stamp width="22" height="26" title="" image="" i1="5c" i2="Ultramarine,\nG" i3="S O37" f1="" f2="" f3="" />
+      <stamp width="22" height="26" title="" image="" i1="5c" i2="ultramarine,\nG" i3="S O37" f1="" f2="" f3="" />
     </row>
 
 		<space height="7" />
@@ -1411,7 +1411,7 @@
 
 			<column width="80.5">
 				<p style="headline">Recreation Sports</p>
-				<space height="-1" />
+				<!--space height="-1" /-->
 				
 				<row space="0">
 					<stamp style="footer_only" width="37" height="0" f2="FISHING" />
@@ -1431,6 +1431,149 @@
 			</column>
 		</row>
 	</page>
+
+	<page no="32" title="Commemoratives (1957-58)">
+		<p style="date">1957</p>
+	
+		<space height="10" />
+		<row space="8" valign="bottom">
+			<column width="42.5">
+				<stamp width="38" height="26" title="David Thompson" image="" i1="5c" i2="ultramarine" i3="S 370" f1="" f2="THOMPSON AND MAP" f3="" />				
+			</column>
+
+			<column width="30.5">
+				<row>
+					<stamp width="26" height="30" title="Royal Visit" image="" i1="5c" i2="black" i3="S 374" f1="" f2="QUEEN ELIZABETH AND PRINCE PHILIP" f3="" />				
+				</row>
+			</column>
+
+			<column width="42.5">
+				<stamp width="38" height="26" title="Mining" image="" i1="5c" i2="black" i3="S 373" f1="" f2="MINER WITH DRILL" f3="" />				
+			</column>
+		</row>
+
+		<space height="5" />
+		<p style="headline">UPU 14th Congress, Ottawa</p>
+
+		<row >
+			<stamp width="22" height="25" title="" image="" i1="5c" i2="dark blue" i3="S 371" f1="" f2="PARLIAMENT BUILDINGS" f3="" />				
+			<stamp width="38" height="26" title="" image="" i1="15c" i2="dark blue" i3="S 372" f1="" f2="POSTHORN AND GLOBE" f3="" />				
+		</row>
+	
+		<space height="20" />
+		<p style="date">1958</p>
+
+		<space height="10" />
+		<row valign="top" space="5">
+			<stamp width="38" height="26" title="" image="" i1="5c" i2="black" i3="S 375" f1="" f2="&quot;A FREE PRESS&quot;" f3="" />				
+			<stamp width="22" height="25" title="" image="" i1="5c" i2="blue" i3="S 376" f1="" f2="INTL. GEOPHYSICAL YEAR" f3="" />				
+			<stamp width="38" height="26" title="" image="" i1="5c" i2="bluish green" i3="S 377" f1="" f2="BRITISH COLUMBIA CENTENARY" f3="" />				
+			<stamp width="38" height="26" title="" image="" i1="5c" i2="bright ultramarine" i3="S 378" f1="" f2="LA VÉRENDRYE" f3="" />				
+			<!--stamp width="38" height="26" title="" image="" i1="5c" i2="bright ultramarine" i3="S 378" f1="" f2="PIERRE GAULTIER DE VARENNES" f3="" /-->				
+		</row>
+
+		<space height="5" />
+		<row valign="top" space="5">
+			<stamp width="38" height="26" title="Founding of Quebec, 350 anniv." image="" i1="5c" i2="dark green and bistre brown" i3="S 379" f1="" f2="CHAMPLAIN AND VIEW OF QUEBEC" f3="" >
+				<title font-size="8" />
+			</stamp>
+			<stamp width="30" height="26" title="" image="" i1="5c" i2="rose lilac" i3="S 380" f1="" f2="IMPORTANCE OF HEALTH" f3="" />				
+			<stamp width="30" height="26" title="" image="" i1="5c" i2="olive and red" i3="S 381" f1="" f2="CANADA&#8217; OIL INDUSTRY" f3="" />				
+			<stamp width="38" height="26" title="" image="" i1="5c" i2="slate blue" i3="S 382" f1="" f2="FIRST ELECTED ASSEMBLY" f3="" />				
+		</row>
+	</page>
+
+	<page no="33" title="Commemoratives (1959-60)">
+		<p style="date">1959</p>
+	
+		<space height="10" />
+		<row valign="bottom" >
+			<stamp width="38" height="26" title="First Flight in Canada" image="" i1="5c" i2="blue and black" i3="S 383" f1="" f2="SILVER DART AND JET PLANE" f3="" />				
+			<stamp width="26" height="38" title="Royal Visit" image="" i1="5c" i2="dark carmine" i3="S 386" f1="" f2="QUEEN ELIZABETH II" f3="" />				
+			<stamp width="38" height="26" title="Plains of Abraham" image="" i1="5c" i2="crimson rose and dark green" i3="S 388" f1="" f2="NATIONAL EMBLEMS" f3="" />				
+		</row>
+
+		<space height="5" />
+		<row space="8">
+			<column width="34.5">
+				<row>
+					<stamp width="30" height="26" title="NATO" image="" i1="5c" i2="violet and blue" i3="S 384" f1="" f2="GLOBE" f3="" />				
+				</row>
+			</column>
+			<column width="87">
+				<p style="headline">St. Lawrence Seaway</p>
+				<space height="-1" />
+				<row space="3">
+					<stamp width="38" height="26" title="" image="" i1="5c" i2="red and blue" i3="S 387" f1="" f2="SEAWAY AND NATIONAL EMBLEMS" f3="" />				
+					<stamp width="40" height="26" title="" image="" i1="4c" i2="United States" i3="S 1131" f1="" f2="JOINT ISSUE WITH UNITED STATES" f3="" />				
+				</row>
+			</column>
+			<column width="34.5" >
+				<row>
+					<stamp width="30" height="26" title="Country Women" image="" i1="5c" i2="apple green and black" i3="S 385" f1="" f2="WOMAN AND TREE" f3="" />				
+				</row>
+			</column>
+		</row>
+
+		<space height="20" />
+		<p style="date">1960</p>
+	
+		<space height="10" />
+		<row valign="top" space="14">
+			<stamp width="26" height="30" title="Girl Guides" image="" i1="5c" i2="brown orange\nand ultramarine" i3="S 389" f1="" f2="GIRL GUIDE EMBLEM" f3="" />				
+			<stamp width="30" height="26" title="Battle of Long Sault" image="" i1="5c" i2="ultramarine\nand bistre brown" i3="S 390" f1="" f2="DOLLARD DES ORMEAUX" f3="" />				
+		</row>
+
+	</page>
+
+
+
+
+
+	 <page no="10055" title="King Edward VII &amp; Quebec Tercentenary - large">
+		<p style="date">1903-08</p>
+
+    <space height="5" />
+    <p style="headline">King Edward VII</p>
+
+    <row>
+      <stamp width="22" height="26" title="" image="" i1="1c" i2="green" i3="S 89" f1="" f2="KING EDWARD VII" f3="" />
+      <stamp width="22" height="26" title="" image="" i1="2c" i2="carmine" i3="S 90" f1="" f2="" f3="" />
+      <stamp width="22" height="26" title="" image="" i1="5c" i2="blue" i3="S 91" f1="" f2="" f3="" />
+      <stamp width="22" height="26" title="" image="" i1="7c" i2="olive bistre" i3="S 92" f1="" f2="" f3="" />
+      <stamp width="22" height="26" title="" image="" i1="10c" i2="brown lilac" i3="S 93" f1="" f2="" f3="" />
+    </row>
+
+    <row>
+      <stamp width="22" height="26" title="" image="" i1="20c" i2="olive green" i3="S 94" f1="" f2="" f3="" />
+      <stamp width="22" height="26" title="" image="" i1="50c" i2="purple" i3="S 95" f1="" f2="" f3="" />
+      <stamp width="41" height="26" title="Imperforated" image="" i1="2c" i2="carmine, imperf., pair" i3="S 90A" f1="" f2="" f3="" />
+    </row>
+
+    <space height="13" />
+		<p style="date">1908</p>
+
+    <space height="5"/>
+    <p style="headline">Quebec Tercentenary</p>
+		<row space="8">
+        <stamp width="38" height="27" title="" image="" i1="1/2c" i2="black brown" i3="S 96" f1="" f2="PRINCE AND PRINCESS OF WALES" f3="" />
+        <stamp width="38" height="27" title="" image="" i1="1c" i2="blue green" i3="S 97" f1="" f2="JACQUES CARTIER AND SAMUEL DE CHAMPLAIN" f3="" />
+        <stamp width="38" height="27" title="" image="" i1="2c" i2="carmine" i3="S 98" f1="" f2="QUEEN ALEXANDRA AND KING EDWARD" f3="" />
+    </row>
+
+		<space height="2" />
+    <row space="8">
+      <stamp width="38" height="27" title="" image="" i1="5c" i2="dark blue" i3="S 99" f1="" f2="CHAMPLAIN&#8217;S HOME IN QUEBEC" f3="" />
+      <stamp width="38" height="27" title="" image="" i1="7c" i2="olive green" i3="S 100" f1="" f2="GENERALS MONTCALM AND WOLFE" f3="" />
+    </row>
+
+		<space height="2" />
+    <row space="8">
+      <stamp width="38" height="27" title="" image="" i1="10c" i2="dark violet" i3="S 101" f1="" f2="VIEW OF QUEBEC IN 1700" f3="" />
+      <stamp width="38" height="27" title="" image="" i1="15c" i2="red orange" i3="S 102" f1="" f2="CHAMPLAIN&#8217;S DEPARTURE FOR WEST" f3="" />
+      <stamp width="38" height="27" title="" image="" i1="20c" i2="yellow brown" i3="S 103" f1="" f2="ARRIVAL OF CARTIER AT QUEBEC" f3="" />
+    </row>
+  </page>
 
 
 </MyAlbum>
