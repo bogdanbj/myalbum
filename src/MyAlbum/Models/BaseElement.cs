@@ -109,7 +109,7 @@ namespace MyAlbum.Models
         public XUnit TopAlign { get; set; }
         public XUnit MiddleAlign { get; set; }
         public XUnit BottomAlign { get; set; }
-        public string Indent { get; set; }
+        public string Indent { get; set; } = "";
         public string Rem
         {
             get => _rem ?? "";

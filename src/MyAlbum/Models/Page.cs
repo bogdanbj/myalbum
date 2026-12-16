@@ -44,7 +44,7 @@ namespace MyAlbum.Models
         public PageBanner? PageBanner { get; set; }
         public PageBorder? PageBorder { get; set; }
         public List<BaseElement> Elements { get; set; }
-        public PdfPage pdfPage { get; set; }
+        public PdfPage pdfPage { get; set; } = null!; // Always assigned by Album right after the page is created
         #endregion
 
         #region Constructors
