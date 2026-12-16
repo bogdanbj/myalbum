@@ -140,7 +140,7 @@ namespace MyAlbum.Models
             foreach (string longLine in longLines)
             {
                 // If the line fits, it's a segment-end line -> don't justify.
-                if (gfx.MeasureString(longLine, Font).Width <= Canvas.W)
+                if (gfx.MeasureString(longLine, Font).Width <= Canvas.W.Point)
                 {
                     result.Add(new TextLine(longLine, false));
                     continue;
@@ -152,7 +152,7 @@ namespace MyAlbum.Models
                 {
                     string candidate = shortLine.Length == 0 ? word : $"{shortLine} {word}";
 
-                    if (gfx.MeasureString(candidate, Font).Width <= Canvas.W)
+                    if (gfx.MeasureString(candidate, Font).Width <= Canvas.W.Point)
                     {
                         // Fits on the current line.
                         shortLine = candidate;

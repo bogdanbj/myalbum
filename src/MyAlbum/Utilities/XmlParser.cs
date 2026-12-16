@@ -186,7 +186,7 @@ namespace MyAlbum.Utilities
                 {
                     case 1:
                         lineWidth1 = XUnit.FromMillimeter(double.Parse(arr[0]));
-                        offset = lineWidth2 = 0;
+                        offset = lineWidth2 = XUnit.Zero;
                         break;
                     case 2:
                         lineWidth1 = lineWidth2 = XUnit.FromMillimeter(double.Parse(arr[0]));
