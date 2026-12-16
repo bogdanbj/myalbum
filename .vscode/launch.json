@@ -2,7 +2,7 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "MyAlbum v8.0",
+      "name": "MyAlbum",
       "type": "coreclr",
       "request": "launch",
       "preLaunchTask": "build-myalbum",
