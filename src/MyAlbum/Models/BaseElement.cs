@@ -15,10 +15,10 @@ namespace MyAlbum.Models
         protected XUnit? _marginRight;
         protected XUnit? _marginBottom;
         protected XUnit? _marginLeft;
-        protected XUnit? _paddingTop;
-        protected XUnit? _paddingRight;
-        protected XUnit? _paddingBottom;
-        protected XUnit? _paddingLeft;
+        // protected XUnit? _paddingTop;
+        // protected XUnit? _paddingRight;
+        // protected XUnit? _paddingBottom;
+        // protected XUnit? _paddingLeft;
         protected string? _height;
         protected string? _width;
         protected bool? _rotate;
@@ -109,7 +109,7 @@ namespace MyAlbum.Models
         public XUnit TopAlign { get; set; }
         public XUnit MiddleAlign { get; set; }
         public XUnit BottomAlign { get; set; }
-        public string Indent { get; set; }
+        public string Indent { get; set; } = "";
         public string Rem
         {
             get => _rem ?? "";
@@ -241,9 +241,9 @@ namespace MyAlbum.Models
     internal abstract class BaseElement<TStyle> : BaseElement
         where TStyle : BaseElementStyle
     {
-        public new TStyle? Style
+        public new TStyle Style
         {
-            get => (TStyle?)base.Style;
+            get => (TStyle)base.Style;
             set => base.Style = value;
         }
     }
