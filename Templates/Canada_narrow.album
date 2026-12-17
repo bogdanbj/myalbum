@@ -315,6 +315,8 @@
     <row>
       <stamp width="21" height="25" title="" image="" i1="1c" i2="green" i3="S MR1" f1="" f2="" f3="" />
       <stamp width="21" height="25" title="" image="" i1="2c" i2="carmine" i3="S MR2" f1="" f2="" f3="" />
+      <stamp width="21" height="25" title="" image="" i1="2c + 1c" i2="carmine" i3="S MR3" f1="" f2="" f3="" />
+      <stamp width="21" height="25" title="" image="" i1="2c + 1c" i2="brown" i3="S MR4" f1="" f2="" f3="" />
     </row>
 
     <space height="12" />
@@ -333,8 +335,6 @@
 
     <space height="8" />
     <row>
-      <stamp width="21" height="25" title="" image="" i1="2c + 1c" i2="carmine" i3="S MR3" f1="" f2="" f3="" />
-      <stamp width="21" height="25" title="" image="" i1="2c + 1c" i2="brown" i3="S MR4" f1="" f2="" f3="" />
       <stamp width="49" height="25" title="Perforated: 12x8" image="" i1="2c + 1c" i2="carmine" i3="S MR5" f1="" f2="" f3="" >
         <line x1="21" y1="0" x2="21" y2="100%" />
         <line x1="41" y1="0" x2="41" y2="100%" />
@@ -1149,8 +1149,8 @@
 		<space height="4" />
 		<row>
       <stamp width="22" height="26" title="" image="" i1="5c" i2="bright blue" i3="S 350" f1="" f2="SIR MACKENZIE BOWELL" f3="" />
-      <stamp width="22" height="26" title="" image="" i1="4c" i2="violet" i3="S 357" f1="" f2="" f3="RICHARD BENNETT" />
-      <stamp width="22" height="26" title="" image="" i1="5c" i2="ultramarine" i3="S 358" f1="" f2="" f3="SIR CHARLES TUPPER" />
+      <stamp width="22" height="26" title="" image="" i1="4c" i2="violet" i3="S 357" f1="" f2="RICHARD BENNETT" f3="" />
+      <stamp width="22" height="26" title="" image="" i1="5c" i2="ultramarine" i3="S 358" f1="SIR CHARLES TUPPER" f2="" f3="" />
     </row>
 
 		<space height="20" />
@@ -1164,6 +1164,22 @@
       <stamp width="38" height="26" title="" image="" i1="5c" i2="purple" i3="S 312" f1="" f2="STEAMSHIPS IN 1851 AND 1951" f3="" />
       <stamp width="38" height="26" title="" image="" i1="7c" i2="deep blue" i3="S 313" f1="" f2="STAGECOACH AND PLANE" f3="" />
       <stamp width="25" height="22" title="" image="" i1="15c" i2="bright red" i3="S 314" f1="" f2="THREE PENNY BEAVER" f3="" />
+    </row>
+
+		<row valign="bottom" space="3">
+			<column width="30%">
+				<p style="headline">Stamp Centenary</p>
+			</column>
+			<column>
+				<row space="3">
+					<stamp width="38" height="26" title="" image="" i1="4c" i2="dark grey" i3="S 311" f1="" f2="TRAINS IN 1851 AND 1951" f3="" />
+					<stamp width="38" height="26" title="" image="" i1="5c" i2="purple" i3="S 312" f1="" f2="STEAMSHIPS IN 1851 AND 1951" f3="" />
+				</row>
+				<row space="3">
+					<stamp width="38" height="26" title="" image="" i1="7c" i2="deep blue" i3="S 313" f1="" f2="STAGECOACH AND PLANE" f3="" />
+					<stamp width="25" height="22" title="" image="" i1="15c" i2="bright red" i3="S 314" f1="" f2="THREE PENNY BEAVER" f3="" />
+				</row>
+			</column>
     </row>
 
 		<space height="12" />
