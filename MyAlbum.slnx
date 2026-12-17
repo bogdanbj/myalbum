@@ -13,5 +13,6 @@
     <File Path="test/data/Templates/Canada.styles" />
     <File Path="test/data/Templates/Canada6.album" />
     <File Path="test/data/Templates/Canada_modern.styles" />
+    <File Path="test/data/Templates/test.album" />
   </Folder>
 </Solution>
