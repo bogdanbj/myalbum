@@ -1,0 +1,55 @@
+<MyAlbum ver="8.0"  styles="Canada_narrow.styles">
+
+	<page no="27" title="Canada&#8217;s Prime Ministers (1951-55)">
+    <p style="date">1951</p>
+
+		<space height="5" />
+<!--
+        <p style="headline">Stamp Centenary</p>
+
+		<row valign="bottom" space="3">
+            <stamp width="38" height="26" title="" image="" i1="4c" i2="dark grey" i3="S 311" f1="" f2="TRAINS IN 1851 AND 1951" f3="" />
+            <stamp width="38" height="26" title="" image="" i1="5c" i2="purple" i3="S 312" f1="" f2="STEAMSHIPS IN 1851 AND 1951" f3="" />
+            <stamp width="38" height="26" title="" image="" i1="7c" i2="deep blue" i3="S 313" f1="" f2="STAGECOACH AND PLANE" f3="" />
+            <stamp width="25" height="22" title="" image="" i1="15c" i2="bright red" i3="S 314" f1="" f2="THREE PENNY BEAVER" f3="" />
+        </row>
+-->
+
+		<row valign="center" space="3">
+			<column width="30">
+				<p style="headline">Stamp Centenary</p>
+			</column>
+			<column width="">
+				<row space="3">
+					<stamp width="38" height="26" title="" image="" i1="4c" i2="dark grey" i3="S 311" f1="" f2="TRAINS IN 1851 AND 1951" f3="" />
+					<stamp width="38" height="26" title="" image="" i1="5c" i2="purple" i3="S 312" f1="" f2="STEAMSHIPS IN 1851 AND 1951" f3="" />
+				</row>
+				<row space="3">
+					<stamp width="38" height="26" title="" image="" i1="7c" i2="deep blue" i3="S 313" f1="" f2="STAGECOACH AND PLANE" f3="" />
+					<stamp width="25" height="22" title="" image="" i1="15c" i2="bright red" i3="S 314" f1="" f2="THREE PENNY BEAVER" f3="" />
+				</row>
+			</column>
+        </row>
+
+		<space height="12" />
+		<row>
+			<column width="90">
+		    <p style="headline">Canada&#8217;s Fishing Resources</p>
+				<row>
+					<stamp width="38" height="26" title="" image="" i1="$1" i2="bright ultramarine" i3="S 302" f1="" f2="FISHERMAN" f3="" />
+					<stamp width="38" height="26" title="" image="" i1="$1" i2="bright ultramarine,\nG" i3="S O27" f1="" f2="" f3="" />
+				</row>
+			</column>
+
+			<space width="8" />
+
+			<column width="42.5">
+		    <p style="headline">Royal Visit</p>
+				<row>
+					<stamp width="38" height="26" title="" image="" i1="4c" i2="violet" i3="S 315" f1="" f2="PRINCESS ELIZABETH AND DUKE OF EDINBURGH" f3="" />
+				</row>
+			</column>
+		</row>
+	</page>
+
+</MyAlbum>

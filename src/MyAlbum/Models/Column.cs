@@ -67,6 +67,7 @@ namespace MyAlbum.Models
             XUnit y = MarginTop;
             XUnit contentHeight = XUnit.Zero;
 
+            // Calculate content height
             for (int i = 0; i < Elements.Count; i++)
             {
                 BaseElement element = Elements[i];
@@ -96,13 +97,9 @@ namespace MyAlbum.Models
             MiddleAlign = H / 2;
             BottomAlign = H;
 
-            // Stack children top-to-bottom (main axis = Y).
+            // Horizontal alignment
             foreach (BaseElement element in Elements)
             {
-                //element.Y = y;
-                y += XUnit.FromPoint(element.H.Point + VSpace.Point);
-
-                // Cross-axis (horizontal) placement by Align.
                 switch (Align)
                 {
                     case Alignment.Left:
