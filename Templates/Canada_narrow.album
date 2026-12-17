@@ -1460,11 +1460,11 @@
 			<stamp width="38" height="26" title="" image="" i1="15c" i2="dark blue" i3="S 372" f1="" f2="POSTHORN AND GLOBE" f3="" />				
 		</row>
 	
-		<space height="20" />
+		<space height="22" />
 		<p style="date">1958</p>
 
-		<space height="10" />
-		<row valign="top" space="5">
+		<space height="8" />
+		<row valign="top" space="3">
 			<stamp width="38" height="26" title="" image="" i1="5c" i2="black" i3="S 375" f1="" f2="&quot;A FREE PRESS&quot;" f3="" />				
 			<stamp width="22" height="25" title="" image="" i1="5c" i2="blue" i3="S 376" f1="" f2="INTL. GEOPHYSICAL YEAR" f3="" />				
 			<stamp width="38" height="26" title="" image="" i1="5c" i2="bluish green" i3="S 377" f1="" f2="BRITISH COLUMBIA CENTENARY" f3="" />				
@@ -1472,8 +1472,8 @@
 			<!--stamp width="38" height="26" title="" image="" i1="5c" i2="bright ultramarine" i3="S 378" f1="" f2="PIERRE GAULTIER DE VARENNES" f3="" /-->				
 		</row>
 
-		<space height="5" />
-		<row valign="top" space="5">
+		<space height="2" />
+		<row valign="top" space="3">
 			<stamp width="38" height="26" title="Founding of Quebec, 350 anniv." image="" i1="5c" i2="dark green and bistre brown" i3="S 379" f1="" f2="CHAMPLAIN AND VIEW OF QUEBEC" f3="" >
 				<title font-size="8" />
 			</stamp>
@@ -1518,7 +1518,7 @@
 		<space height="20" />
 		<p style="date">1960</p>
 	
-		<space height="10" />
+		<space height="8" />
 		<row valign="top" space="14">
 			<stamp width="26" height="30" title="Girl Guides" image="" i1="5c" i2="brown orange\nand ultramarine" i3="S 389" f1="" f2="GIRL GUIDE EMBLEM" f3="" />				
 			<stamp width="30" height="26" title="Battle of Long Sault" image="" i1="5c" i2="ultramarine\nand bistre brown" i3="S 390" f1="" f2="DOLLARD DES ORMEAUX" f3="" />				

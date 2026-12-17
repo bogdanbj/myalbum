@@ -1,5 +1,5 @@
 <styles>
-  <!--  Colors can be specified by name or by RGB values (0-255, 0-255, 0-255).
+  <!-- COLORS can be specified by name or by RGB values (0-255, 0-255, 0-255).
 					When using RGB values, the color attribute should be a tupple of 3 RGB values separated by commas.
 					When using color names, the color attribute should be one of the following known names:
           

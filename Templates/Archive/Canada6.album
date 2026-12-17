@@ -1,9 +1,9 @@
-﻿<MyAlbum ver="4.0" styles="Canada.styles">
+﻿<MyAlbum ver="8.0" styles="Canada_modern.styles">
 
 
 	<!-- Cover -->	
 		<page style="cover" no="1" title="Cover">
-			<row height="110" />
+			<space height="110" />
 			<row>
 				<text style="headline" font_size="36" font_style="italic">1 9 8 4  -  2 0 1 0</text>
 			</row>
@@ -11,7 +11,7 @@
 			.
 	<!-- 1984 -->
 		<page no="2" title="Commemorative 1984">
-			<row height="10" />
+			<space height="10" />
 
 			<row space="20" valign="bottom">
 				<column width="36" rem="Yellowknife" >
