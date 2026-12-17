@@ -111,6 +111,9 @@ namespace MyAlbum
             catch (Exception ex)
             {
                 Console.WriteLine($"Error: {ex.Message}");
+                Console.WriteLine();
+                Console.WriteLine("Press any key to close...");
+                Console.ReadKey();
             }
 
 #if DEBUG

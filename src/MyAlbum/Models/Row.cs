@@ -98,13 +98,44 @@ namespace MyAlbum.Models
 
             // Calculate the top and bottom height and get the max.
             //H = XUnit.Zero;
-            XUnit 
-                topHeight = XUnit.Zero, 
-                bottomHeight = XUnit.Zero;
+            XUnit topHeight = XUnit.Zero, 
+                bottomHeight = XUnit.Zero,
+                contentWidth = XUnit.Zero;
+            Column? stretchedColumn = null;
             foreach (var element in Elements)
             {
+                // element.Calculate(gfx, Canvas);
+                if (element is Column && string.IsNullOrWhiteSpace(element.Width))
+                {
+                    if (stretchedColumn != null)
+                        throw new InvalidOperationException("Only one column can be stretched in a row.\nThe rest must have an explicit, non-empty, width attribute");
+                    stretchedColumn = (Column)element;
+                }
+            } 
+            
+            // 1. Measure everything except the stretched column.
+            XUnit usedWidth = XUnit.Zero;
+            foreach (var element in Elements)
+            {
+                if (element == stretchedColumn) continue;
                 element.Calculate(gfx, Canvas);
+                usedWidth += element.W;
+            }
+            
+            // 2. The stretched column takes what is left, after the fixed gaps.
+            if (stretchedColumn != null)
+            {
+                XUnit gaps = SpacingMode == SpacingMode.FS
+                    ? XUnit.FromPoint((Elements.Count - 1) * Space.Point)
+                    : XUnit.Zero;
 
+                stretchedColumn.Width = (Canvas.W - usedWidth - gaps).Millimeter.ToString();
+                stretchedColumn.Calculate(gfx, Canvas);
+            }
+            
+            // Vertical alignment
+            foreach (var element in Elements)
+            {                
                 switch (VAlign)
                 {
                     case VerticalAlignment.Top:
@@ -128,6 +159,7 @@ namespace MyAlbum.Models
             }
             this.H = topHeight + bottomHeight + MarginTop + MarginBottom;
 
+            // Horizontal alignment
             // Calculate the position of the elements based on the row's alignment and spacing mode
             #region Vertical Alignment
             foreach (BaseElement element in Elements)
@@ -151,8 +183,9 @@ namespace MyAlbum.Models
 
             #region Horizontal Alignment
             XUnit 
-                contentWidth = XUnit.Zero,
+                // contentWidth = XUnit.Zero,
                 leadWidth = XUnit.Zero;
+            contentWidth = XUnit.Zero;
             foreach (BaseElement element in Elements)
             {
                 contentWidth += element.W;
