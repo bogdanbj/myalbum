@@ -10,7 +10,7 @@ cd C:\Git\myalbum\src\MyAlbum
 
 dotnet publish -c Release -r win-x64 --self-contained true `
   -p:PublishSingleFile=true `
-  -o C:\Temp\MyAlbumDist
+  -o C:\MyAlbum\MyAlbumDist
 ```
 
 ```powershell
@@ -18,7 +18,7 @@ cd C:\Git\myalbum\src\FontManager
 
 dotnet publish -c Release -r win-x64 --self-contained true `
   -p:PublishSingleFile=true `
-  -o C:\Temp\FontManagerDist
+  -o C:\MyAlbum\FontManagerDist
 ```
 
 ### macOS (local)

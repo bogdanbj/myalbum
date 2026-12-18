@@ -122,7 +122,7 @@
   <text style="text_default" default="true" align="left" font-name="Century Gothic" font-size="8" font-style="regular" />
   <text style="date" align="center" font-name="Century Gothic" font-size="14" bgcolor="DarkSeaGreen"/>
   <text style="chapter" width ="100%" align="center" font-name="Century Gothic" font-style="italic" font-size="36"/>
-  <text style="headline" align="center" font-name="Century Gothic" font-size="10" bgcolor="CadetBlue" margin="0,0,1,0"/>
+  <text style="headline" align="center" font-name="Century Gothic" font-size="10" bgcolor="CadetBlue" margin="0,0,0,0"/>
   <text style="story" align="left" font-name="Century Gothic" font-size="8" wrap="true" bgcolor ="MediumAquamarine" />
   <text style="title" align="center" font-name="Century Gothic" font-size="10" bgcolor ="MediumAquamarine" />
   <text style="inside" align="center" font-name="Century Gothic" font-size="6" bgcolor="MediumAquamarine" />

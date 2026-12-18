@@ -119,6 +119,11 @@ namespace MyAlbum.Models
             // Reset the total W and H.
             W = Canvas.W + (MarginLeft + MarginRight);
             H = Canvas.H + (MarginTop + MarginBottom);
+
+            //
+            TopAlign = XUnit.Zero;
+            MiddleAlign = H / 2;
+            BottomAlign = H;
         }
 
         protected TextLine[] Split(XGraphics gfx)

@@ -141,6 +141,7 @@ namespace MyAlbum.Models
             _width = element.Attribute("width")?.Value;
             _rotate = XmlParser.ParseBool(element.Attribute("rotate")?.Value);
             // IsDebug is inherited. modify it only if attribute exists.
+            XAttribute? debugAttribute = element.Attribute("debug");
             bool? debug = XmlParser.ParseBool(element.Attribute("debug")?.Value);
             if (debug.HasValue)
                 _isDebug = debug.Value;
