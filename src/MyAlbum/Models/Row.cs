@@ -96,41 +96,58 @@ namespace MyAlbum.Models
                 };
             }
 
-            // Calculate the top and bottom height and get the max.
-            //H = XUnit.Zero;
-            XUnit topHeight = XUnit.Zero, 
+            /*
+             * contentWidth is the total width af all elements except spaces (shims).
+             * shimWidth is the width of all the Space elements.
+             */
+            XUnit topHeight = XUnit.Zero,
                 bottomHeight = XUnit.Zero,
-                contentWidth = XUnit.Zero;
+                elementsWidth = XUnit.Zero;
+                //spaceElementsWidth = XUnit.Zero;
+
             Column? stretchedColumn = null;
+            int nonSpaceElementCount = 0;
+            BaseElement lastNonSpaceElement = null;
+
+            // Loop through elements and measure different things
             foreach (var element in Elements)
             {
-                // element.Calculate(gfx, Canvas);
+                // Calculate() all elements except for the "stretched" column - stretched column is still to have "Width" assigned.
+                // Measure the total width of those elements so we'll know how much to stretch the remaining column    
                 if (element is Column && string.IsNullOrWhiteSpace(element.Width))
                 {
                     if (stretchedColumn != null)
                         throw new InvalidOperationException("Only one column can be stretched in a row.\nThe rest must have an explicit, non-empty, width attribute");
                     stretchedColumn = (Column)element;
                 }
+                else
+                { 
+                    element.Calculate(gfx, Canvas);
+                    elementsWidth += element.W;
+                }
+
+                // Count all the non-space elements. 
+                // This will be used to calculate the number of gaps between the content elements.
+                // Space is just added space. It is not wrapped in gaps.
+                if (!(element is Space))
+                {
+                    lastNonSpaceElement = element;
+                    nonSpaceElementCount++;
+                }
             } 
             
-            // 1. Measure everything except the stretched column.
-            XUnit usedWidth = XUnit.Zero;
-            foreach (var element in Elements)
-            {
-                if (element == stretchedColumn) continue;
-                element.Calculate(gfx, Canvas);
-                usedWidth += element.W;
-            }
-            
-            // 2. The stretched column takes what is left, after the fixed gaps.
+            // Stretch the remaining column.
             if (stretchedColumn != null)
             {
-                XUnit gaps = SpacingMode == SpacingMode.FS
-                    ? XUnit.FromPoint((Elements.Count - 1) * Space.Point)
+                // If FS, substract the gaps from remaining width, then stretch.
+                // If JS or ES, assume gaps will be zero and stretch the column as much as possible.
+                XUnit spacesWidth = (SpacingMode == SpacingMode.FS)
+                    ? XUnit.FromPoint((nonSpaceElementCount - 1) * Space.Point)
                     : XUnit.Zero;
 
-                stretchedColumn.Width = (Canvas.W - usedWidth - gaps).Millimeter.ToString();
+                stretchedColumn.Width = (Canvas.W - elementsWidth - spacesWidth).Millimeter.ToString();
                 stretchedColumn.Calculate(gfx, Canvas);
+                elementsWidth += stretchedColumn.W;
             }
             
             // Vertical alignment
@@ -182,26 +199,39 @@ namespace MyAlbum.Models
             #endregion
 
             #region Horizontal Alignment
-            XUnit 
-                // contentWidth = XUnit.Zero,
-                leadWidth = XUnit.Zero;
-            contentWidth = XUnit.Zero;
-            foreach (BaseElement element in Elements)
-            {
-                contentWidth += element.W;
-            }
+            XUnit leadWidth = XUnit.Zero;
+
             switch (SpacingMode)
             {   
                 case SpacingMode.FS:
-                    contentWidth += XUnit.FromPoint((Elements.Count - 1) * Space.Point);
-                    leadWidth = (Canvas.W - contentWidth) / 2;
+                    XUnit spacesWidth = XUnit.FromPoint((nonSpaceElementCount - 1) * Space.Point);
+                    leadWidth = Align switch
+                    {
+                        Alignment.Left => XUnit.Zero,
+                        Alignment.Center => (Canvas.W - elementsWidth - spacesWidth) / 2,
+                        Alignment.Right => (Canvas.W - elementsWidth - spacesWidth),
+                        _ => (Canvas.W - elementsWidth - spacesWidth) / 2,
+                    };
                     break;
                 case SpacingMode.ES:
-                    leadWidth = Space = XUnit.FromPoint( (Canvas.W - contentWidth).Point / (Elements.Count + 1) );
+                    leadWidth = Space = 
+                        XUnit.FromPoint( (Canvas.W - elementsWidth).Point / 
+                            (nonSpaceElementCount + 1) );
                     break;
                 case SpacingMode.JS:
-                    leadWidth = Elements.Count > 1 ? XUnit.Zero : (Canvas.W - contentWidth) / 2;
-                    Space = Elements.Count > 1 ? XUnit.FromPoint((Canvas.W - contentWidth).Point / (Elements.Count - 1)) : XUnit.Zero;
+                    leadWidth = nonSpaceElementCount > 1 
+                        ? XUnit.Zero 
+                        : Align switch
+                        {
+                            Alignment.Left => XUnit.Zero,
+                            Alignment.Center => (Canvas.W - elementsWidth) / 2,
+                            Alignment.Right => (Canvas.W - elementsWidth),
+                            _ => (Canvas.W - elementsWidth) / 2,
+                        };
+                    Space = nonSpaceElementCount > 1 
+                        ? XUnit.FromPoint((Canvas.W - elementsWidth).Point / 
+                            (nonSpaceElementCount - 1)) 
+                        : XUnit.Zero;
                     break;
                 default:
                     break;
@@ -209,29 +239,32 @@ namespace MyAlbum.Models
             foreach (BaseElement element in Elements)
             {
                 element.X = leadWidth;
-                leadWidth += element.W + Space;
+                if (element == lastNonSpaceElement)
+                    leadWidth += element.W;
+                else
+                    leadWidth += element.W + (element is Space ? XUnit.Zero : Space);
             }
 
-            if (Elements.Count == 1)
-            {
-                switch (Align)
-                {
-                    case Alignment.Left:
-                        //Elements[0].X = Canvas.X;
-                        Elements[0].X = XUnit.Zero;
-                        break;
-                    case Alignment.Center:
-                        //Elements[0].X = Canvas.X + (Canvas.W - Elements[0].W) / 2;
-                        Elements[0].X = (Canvas.W - Elements[0].W) / 2;
-                        break;
-                    case Alignment.Right:
-                        //Elements[0].X = Canvas.X + Canvas.W - Elements[0].W;
-                        Elements[0].X = Canvas.W - Elements[0].W;
-                        break;
-                    default:
-                        break;
-                }
-            }
+            //if (Elements.Count == 1)
+            //{
+            //    switch (Align)
+            //    {
+            //        case Alignment.Left:
+            //            //Elements[0].X = Canvas.X;
+            //            Elements[0].X = XUnit.Zero;
+            //            break;
+            //        case Alignment.Center:
+            //            //Elements[0].X = Canvas.X + (Canvas.W - Elements[0].W) / 2;
+            //            Elements[0].X = (Canvas.W - Elements[0].W) / 2;
+            //            break;
+            //        case Alignment.Right:
+            //            //Elements[0].X = Canvas.X + Canvas.W - Elements[0].W;
+            //            Elements[0].X = Canvas.W - Elements[0].W;
+            //            break;
+            //        default:
+            //            break;
+            //    }
+            //}
 
             //XUnit xPos;//, yPos;
             //XUnit contentWidth = XUnit.Zero;
