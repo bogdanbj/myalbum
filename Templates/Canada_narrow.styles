@@ -109,7 +109,7 @@
   <frame style="stamp_frame" default="true" frame-type="double" frame-alignment="outside" frame-width="0.4, 0.4, 0.1" margin="2" bgcolor="255,255,255" />
   <frame style="page_border" default="false" frame-type="double" frame-alignment="outside" frame-width="0.5, 0.5, 0.2" margin="0,6" bgcolor="Ivory"/>
   <frame style="stamp_frame_2" default="false" frame-type="single" frame-alignment="inside" frame-width="3" margin="2" />
-  <frame style="stamp_frame_3" default="false" frame-type="double" frame-alignment="inside" frame-width="0.4, 0.6, 3" margin="2.25" />
+  <frame style="stamp_frame_3" default="false" frame-type="double" frame-alignment="inside" frame-width="0.4, 0.6, 3" margin="3" />
   <frame style="no_frame" default="false" frame-type="none" margin="0" />
 
   <!-- TEXT
